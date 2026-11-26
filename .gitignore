@@ -1,0 +1,12 @@
+# Dependências e build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Logs
+*.log
+
+# Sistema / Editor
+.DS_Store
+Thumbs.db
